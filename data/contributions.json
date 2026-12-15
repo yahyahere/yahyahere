@@ -1,8 +1,8 @@
 {
  "username": "yahyahere",
- "fetched_at": "2026-12-13T21:44Z",
+ "fetched_at": "2026-12-15T01:55Z",
  "stats": {
-  "total": 8,
+  "total": 6,
   "current_streak": 0,
   "longest_streak": 1,
   "best_day": {
@@ -1634,7 +1634,7 @@
   {
    "date": "2026-10-31",
    "count": 1,
-   "level": 1
+   "level": 4
   },
   {
    "date": "2026-11-01",
@@ -1848,6 +1848,16 @@
   },
   {
    "date": "2026-12-13",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-14",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-12-15",
    "count": 0,
    "level": 0
   }
