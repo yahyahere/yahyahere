@@ -1,6 +1,6 @@
 {
  "username": "yahyahere",
- "fetched_at": "2027-01-01T15:01Z",
+ "fetched_at": "2027-01-02T13:49Z",
  "stats": {
   "total": 6,
   "current_streak": 0,
@@ -1874,6 +1874,11 @@
   },
   {
    "date": "2027-01-01",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2027-01-02",
    "count": 0,
    "level": 0
   }
